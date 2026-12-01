@@ -1,5 +1,3 @@
-package rush.hour.service;
-
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
@@ -11,6 +9,8 @@ import org.junit.jupiter.api.io.TempDir;
 import rush.hour.model.Board;
 import rush.hour.model.Orientation;
 import rush.hour.model.Vehicle;
+import rush.hour.service.GameManager;
+import rush.hour.service.MovementValidator;
 
 /**
  * Egysegtesztek a mozgasszabalyokhoz, palyabetolteshez es mentokorhoz.

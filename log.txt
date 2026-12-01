@@ -123,3 +123,202 @@
 [2026-12-01 14:53:59] Mod beallitva: 2 jatekos
 [2026-12-01 14:53:59] Betoltes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit482493121133559349\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
 [2026-12-01 14:53:59] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 16:15:30] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 16:15:30] Mod beallitva: 2 jatekos
+[2026-12-01 16:15:30] Lepes | Mod: 2P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 16:15:30] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit6727711472554590399\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 16:15:30] Mod beallitva: 2 jatekos
+[2026-12-01 16:15:30] Betoltes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit6727711472554590399\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 16:15:30] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 16:47:52] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 16:47:52] Mod beallitva: 2 jatekos
+[2026-12-01 16:47:52] Lepes | Mod: 2P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 16:47:52] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit17755927138224073512\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 16:47:52] Mod beallitva: 2 jatekos
+[2026-12-01 16:47:52] Betoltes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit17755927138224073512\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 16:47:52] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 16:53:41] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 16:53:41] Mod beallitva: 2 jatekos
+[2026-12-01 16:53:41] Lepes | Mod: 2P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 16:53:41] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit12164873365133940124\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 16:53:41] Mod beallitva: 2 jatekos
+[2026-12-01 16:53:41] Betoltes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit12164873365133940124\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 16:53:42] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 16:55:39] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 16:55:39] Mod beallitva: 2 jatekos
+[2026-12-01 16:55:39] Lepes | Mod: 2P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 16:55:39] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit5719378771965000096\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 16:55:39] Mod beallitva: 2 jatekos
+[2026-12-01 16:55:39] Betoltes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit5719378771965000096\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 16:55:39] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:09:38] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:09:38] Mod beallitva: 2 jatekos
+[2026-12-01 17:09:38] Lepes | Mod: 2P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:09:38] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit1001821650404360443\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:09:38] Mod beallitva: 2 jatekos
+[2026-12-01 17:09:38] Betoltes sikeres | Forras: C:\Users\marko\AppData\Local\Temp\junit1001821650404360443\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:09:38] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:10:28] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:10:28] Mod beallitva: 2 jatekos
+[2026-12-01 17:10:28] Lepes | Mod: 2P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:10:28] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit12986590343410917277\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:10:28] Mod beallitva: 2 jatekos
+[2026-12-01 17:10:28] Betoltes sikeres | Forras: C:\Users\marko\AppData\Local\Temp\junit12986590343410917277\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:10:28] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:27:39] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:27:39] Mod beallitva: 2 jatekos
+[2026-12-01 17:27:39] Lepes | Mod: 2P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:27:39] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit10820619213304378577\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:27:39] Mod beallitva: 2 jatekos
+[2026-12-01 17:27:39] Betoltes sikeres | Forras: C:\Users\marko\AppData\Local\Temp\junit10820619213304378577\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:27:39] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:28:27] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:28:27] Mod beallitva: 2 jatekos
+[2026-12-01 17:28:27] Lepes | Mod: 2P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:28:27] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit7139397568356513162\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:28:27] Mod beallitva: 2 jatekos
+[2026-12-01 17:28:27] Betoltes sikeres | Forras: C:\Users\marko\AppData\Local\Temp\junit7139397568356513162\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:28:27] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:28:40] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:28:40] Mod beallitva: 2 jatekos
+[2026-12-01 17:28:40] Lepes | Mod: 2P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:28:40] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit6181090665120718305\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:28:40] Mod beallitva: 2 jatekos
+[2026-12-01 17:28:40] Betoltes sikeres | Forras: C:\Users\marko\AppData\Local\Temp\junit6181090665120718305\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:28:40] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:39:16] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:39:16] Mentes sikeres (repository) | Fajl: C:\Users\marko\AppData\Local\Temp\junit1208934918660290402\game.txt
+[2026-12-01 17:39:16] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:39:16] Betoltes sikeres | Forras: persistence | Mod: 1P | Aktualis jatekos: Player1
+[2026-12-01 17:39:16] Mentesi hiba (bad.txt): Save failed
+[2026-12-01 17:39:16] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:39:16] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:39:16] Ervenytelen lepes | Jatekos: Player1 | Jarmu: X | Lepes: 99
+[2026-12-01 17:39:16] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:39:16] Mod beallitva: 2 jatekos
+[2026-12-01 17:39:16] Lepes | Mod: 2P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:39:16] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit1546826618193913427\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:39:16] Mod beallitva: 2 jatekos
+[2026-12-01 17:39:16] Betoltes sikeres | Forras: C:\Users\marko\AppData\Local\Temp\junit1546826618193913427\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:39:16] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:44:07] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:44:08] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:44:08] Mentes sikeres (repository) | Fajl: C:\Users\marko\AppData\Local\Temp\junit8983745232830096023\game.txt
+[2026-12-01 17:44:08] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:44:08] Betoltes sikeres | Forras: persistence | Mod: 1P | Aktualis jatekos: Player1
+[2026-12-01 17:44:08] Mentesi hiba (bad.txt): Save failed
+[2026-12-01 17:44:08] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:44:08] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:44:08] Ervenytelen lepes | Jatekos: Player1 | Jarmu: X | Lepes: 99
+[2026-12-01 17:44:08] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:44:08] Mod beallitva: 2 jatekos
+[2026-12-01 17:44:08] Lepes | Mod: 2P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:44:08] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit1155628767019237857\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:44:08] Mod beallitva: 2 jatekos
+[2026-12-01 17:44:08] Betoltes sikeres | Forras: C:\Users\marko\AppData\Local\Temp\junit1155628767019237857\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:44:08] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:47:31] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:47:31] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:47:31] Mentes sikeres (repository) | Fajl: C:\Users\marko\AppData\Local\Temp\junit1771944356166071699\game.txt
+[2026-12-01 17:47:31] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:47:31] Betoltes sikeres | Forras: persistence | Mod: 1P | Aktualis jatekos: Player1
+[2026-12-01 17:47:31] Mentesi hiba (bad.txt): Save failed
+[2026-12-01 17:47:31] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:47:31] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:47:31] Ervenytelen lepes | Jatekos: Player1 | Jarmu: X | Lepes: 99
+[2026-12-01 17:47:31] Ervenytelen lepes | Jatekos: Player1 | Jarmu: ? | Lepes: 1
+[2026-12-01 17:47:31] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:47:31] 2 jatekos mod inditva | P1: P1 | P2: P2
+[2026-12-01 17:47:31] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit11086205345483610262\nested\state.txt | Mod: 2P | Aktualis jatekos: P1
+[2026-12-01 17:47:31] Elutasitott betoltes: 2 jatekos mentes 1 jatekos modban (C:\Users\marko\AppData\Local\Temp\junit11086205345483610262\nested\state.txt)
+[2026-12-01 17:47:31] Mod beallitva: 2 jatekos
+[2026-12-01 17:47:31] Betoltes sikeres | Forras: C:\Users\marko\AppData\Local\Temp\junit11086205345483610262\nested\state.txt | Mod: 2P | Aktualis jatekos: P1
+[2026-12-01 17:47:31] Mod beallitva: 1 jatekos
+[2026-12-01 17:47:31] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit11086205345483610262\single.txt | Mod: 1P | Aktualis jatekos: Player1
+[2026-12-01 17:47:31] Elutasitott betoltes: 1 jatekos mentes 2 jatekos modban (C:\Users\marko\AppData\Local\Temp\junit11086205345483610262\single.txt)
+[2026-12-01 17:47:31] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:47:31] 2 jatekos mod inditva | P1: Anna | P2: Bela
+[2026-12-01 17:47:31] Lepes | Mod: 2P | Jatekos: Anna | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:47:31] Mod beallitva: 1 jatekos
+[2026-12-01 17:47:31] 1 jatekos mod inditva | Jatekos: Jatekos1
+[2026-12-01 17:47:31] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:47:31] Mod beallitva: 2 jatekos
+[2026-12-01 17:47:31] Lepes | Mod: 2P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:47:31] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit887922592163511818\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:47:31] Mod beallitva: 2 jatekos
+[2026-12-01 17:47:31] Betoltes sikeres | Forras: C:\Users\marko\AppData\Local\Temp\junit887922592163511818\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:47:31] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:50:06] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:50:06] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: V | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:50:06] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: V | Delta: -1 | Ossz lepes: 2
+[2026-12-01 17:50:06] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: X | Delta: -1 | Ossz lepes: 3
+[2026-12-01 17:50:06] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: X | Delta: 2 | Ossz lepes: 4
+[2026-12-01 17:50:06] 2 jatekos mod inditva | P1: !!! | P2: Jatekos2
+[2026-12-01 17:50:06] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:50:06] Mentes sikeres (repository) | Fajl: C:\Users\marko\AppData\Local\Temp\junit135416817592412967\game.txt
+[2026-12-01 17:50:06] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:50:06] Betoltes sikeres | Forras: persistence | Mod: 1P | Aktualis jatekos: Player1
+[2026-12-01 17:50:06] Mentesi hiba (bad.txt): Save failed
+[2026-12-01 17:50:06] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:50:06] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:50:06] Ervenytelen lepes | Jatekos: Player1 | Jarmu: X | Lepes: 99
+[2026-12-01 17:50:06] Ervenytelen lepes | Jatekos: Player1 | Jarmu: ? | Lepes: 1
+[2026-12-01 17:50:06] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:50:06] 2 jatekos mod inditva | P1: P1 | P2: P2
+[2026-12-01 17:50:06] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit9376489641475322551\nested\state.txt | Mod: 2P | Aktualis jatekos: P1
+[2026-12-01 17:50:06] Elutasitott betoltes: 2 jatekos mentes 1 jatekos modban (C:\Users\marko\AppData\Local\Temp\junit9376489641475322551\nested\state.txt)
+[2026-12-01 17:50:06] Mod beallitva: 2 jatekos
+[2026-12-01 17:50:06] Betoltes sikeres | Forras: C:\Users\marko\AppData\Local\Temp\junit9376489641475322551\nested\state.txt | Mod: 2P | Aktualis jatekos: P1
+[2026-12-01 17:50:06] Mod beallitva: 1 jatekos
+[2026-12-01 17:50:06] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit9376489641475322551\single.txt | Mod: 1P | Aktualis jatekos: Player1
+[2026-12-01 17:50:06] Elutasitott betoltes: 1 jatekos mentes 2 jatekos modban (C:\Users\marko\AppData\Local\Temp\junit9376489641475322551\single.txt)
+[2026-12-01 17:50:06] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:50:06] 2 jatekos mod inditva | P1: Anna | P2: Bela
+[2026-12-01 17:50:06] Lepes | Mod: 2P | Jatekos: Anna | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:50:06] Mod beallitva: 1 jatekos
+[2026-12-01 17:50:06] 1 jatekos mod inditva | Jatekos: Jatekos1
+[2026-12-01 17:50:06] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:50:06] Mod beallitva: 2 jatekos
+[2026-12-01 17:50:06] Lepes | Mod: 2P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:50:06] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit13951219018926649227\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:50:06] Mod beallitva: 2 jatekos
+[2026-12-01 17:50:06] Betoltes sikeres | Forras: C:\Users\marko\AppData\Local\Temp\junit13951219018926649227\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:50:06] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:51:18] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:51:18] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: V | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:51:18] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: V | Delta: -1 | Ossz lepes: 2
+[2026-12-01 17:51:18] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: X | Delta: -1 | Ossz lepes: 3
+[2026-12-01 17:51:18] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: X | Delta: 2 | Ossz lepes: 4
+[2026-12-01 17:51:18] 2 jatekos mod inditva | P1: !!! | P2: Jatekos2
+[2026-12-01 17:51:18] Betoltes sikeres | Forras: persistence | Mod: 2P | Aktualis jatekos: !!!
+[2026-12-01 17:51:18] Lepes | Mod: 2P | Jatekos: !!! | Jarmu: X | Delta: 1 | Ossz lepes: 4
+[2026-12-01 17:51:18] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:51:18] Mentes sikeres (repository) | Fajl: C:\Users\marko\AppData\Local\Temp\junit2854680079860871041\game.txt
+[2026-12-01 17:51:18] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:51:18] Betoltes sikeres | Forras: persistence | Mod: 1P | Aktualis jatekos: Player1
+[2026-12-01 17:51:18] Mentesi hiba (bad.txt): Save failed
+[2026-12-01 17:51:18] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:51:18] Lepes | Mod: 1P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:51:18] Ervenytelen lepes | Jatekos: Player1 | Jarmu: X | Lepes: 99
+[2026-12-01 17:51:18] Ervenytelen lepes | Jatekos: Player1 | Jarmu: ? | Lepes: 1
+[2026-12-01 17:51:18] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:51:18] 2 jatekos mod inditva | P1: P1 | P2: P2
+[2026-12-01 17:51:18] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit16945225631884615231\nested\state.txt | Mod: 2P | Aktualis jatekos: P1
+[2026-12-01 17:51:18] Elutasitott betoltes: 2 jatekos mentes 1 jatekos modban (C:\Users\marko\AppData\Local\Temp\junit16945225631884615231\nested\state.txt)
+[2026-12-01 17:51:18] Mod beallitva: 2 jatekos
+[2026-12-01 17:51:19] Betoltes sikeres | Forras: C:\Users\marko\AppData\Local\Temp\junit16945225631884615231\nested\state.txt | Mod: 2P | Aktualis jatekos: P1
+[2026-12-01 17:51:19] Mod beallitva: 1 jatekos
+[2026-12-01 17:51:19] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit16945225631884615231\single.txt | Mod: 1P | Aktualis jatekos: Player1
+[2026-12-01 17:51:19] Elutasitott betoltes: 1 jatekos mentes 2 jatekos modban (C:\Users\marko\AppData\Local\Temp\junit16945225631884615231\single.txt)
+[2026-12-01 17:51:19] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:51:19] 2 jatekos mod inditva | P1: Anna | P2: Bela
+[2026-12-01 17:51:19] Lepes | Mod: 2P | Jatekos: Anna | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:51:19] Mod beallitva: 1 jatekos
+[2026-12-01 17:51:19] 1 jatekos mod inditva | Jatekos: Jatekos1
+[2026-12-01 17:51:19] Palya betoltve: /map.txt (jarmuvek: 8)
+[2026-12-01 17:51:19] Mod beallitva: 2 jatekos
+[2026-12-01 17:51:19] Lepes | Mod: 2P | Jatekos: Player1 | Jarmu: X | Delta: 1 | Ossz lepes: 1
+[2026-12-01 17:51:19] Mentes sikeres | Fajl: C:\Users\marko\AppData\Local\Temp\junit9086292560534889580\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:51:19] Mod beallitva: 2 jatekos
+[2026-12-01 17:51:19] Betoltes sikeres | Forras: C:\Users\marko\AppData\Local\Temp\junit9086292560534889580\test_save.txt | Mod: 2P | Aktualis jatekos: Player2
+[2026-12-01 17:51:19] Palya betoltve: /map.txt (jarmuvek: 8)

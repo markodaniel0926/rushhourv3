@@ -12,6 +12,7 @@ import java.nio.file.StandardOpenOption;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 import rush.hour.model.Board;
 import rush.hour.model.Orientation;
@@ -203,10 +204,9 @@ public class GameManager {
     }
 
     /**
-     * Jatekallas mentese az aktualis modhoz es jatekosnevekhez tartozo fajlba.
+     * Aktualis jatekallas szoveges szerializalasa a perzisztencia reteghez.
      */
-    public String saveGame(final String targetPath) {
-        Path path = Paths.get(targetPath);
+    public String serializeState() {
         List<String> out = new ArrayList<>();
         out.add("MODE=" + (twoPlayerMode ? "2P" : "1P"));
         out.add("CURRENT_PLAYER=" + currentPlayer);
@@ -217,13 +217,32 @@ public class GameManager {
             out.add("V;" + v.getId() + ";" + v.getOrientation().name()
                     + ";" + v.getRow() + ";" + v.getCol() + ";" + v.getLength());
         }
+        return String.join(System.lineSeparator(), out) + System.lineSeparator();
+    }
+
+    /**
+     * Szoveges mentesi tartalom visszatoltese a jatekallapotba.
+     */
+    public void deserializeState(final String rawContent) {
+        if (rawContent == null || rawContent.isBlank()) {
+            throw new IllegalArgumentException("Ures mentesi tartalom.");
+        }
+        List<String> lines = Arrays.asList(rawContent.split("\\R"));
+        applyLoadedLines(lines, "persistence");
+    }
+
+    /**
+     * Jatekallas mentese az aktualis modhoz es jatekosnevekhez tartozo fajlba.
+     */
+    public String saveGame(final String targetPath) {
+        Path path = Paths.get(targetPath);
         try {
             if (path.getParent() != null) {
                 Files.createDirectories(path.getParent());
             }
-            Files.write(path, out, StandardCharsets.UTF_8);
+            Files.writeString(path, serializeState(), StandardCharsets.UTF_8);
         } catch (IOException e) {
-            log("Mentési hiba (" + targetPath + "): " + e.getMessage());
+            log("Mentesi hiba (" + targetPath + "): " + e.getMessage());
             throw new IllegalStateException("Nem sikerult menteni: " + targetPath, e);
         }
         log("Mentes sikeres | Fajl: " + targetPath
@@ -233,7 +252,7 @@ public class GameManager {
     }
 
     /**
-     * Jatekallas visszatoltese, szigoruan ellenorizve, hogy 1P-bol 1P, 2P-bol 2P mentest toltsunk.
+     * Jatekallas visszatoltese fajlbol.
      */
     public void loadGame(final String sourcePath) {
         Path path = Paths.get(sourcePath);
@@ -246,7 +265,10 @@ public class GameManager {
         } catch (IOException e) {
             throw new IllegalStateException("Hiba a mentes olvasasakor: " + sourcePath, e);
         }
+        applyLoadedLines(lines, sourcePath);
+    }
 
+    private void applyLoadedLines(final List<String> lines, final String sourceLabel) {
         String fileMode = null;
         int loadedCurrentPlayer = 1;
         String loadedP1 = "";
@@ -262,7 +284,8 @@ public class GameManager {
             if (line.startsWith("MODE=")) {
                 fileMode = line.substring("MODE=".length()).trim();
             } else if (line.startsWith("CURRENT_PLAYER=")) {
-                loadedCurrentPlayer = Integer.parseInt(line.substring("CURRENT_PLAYER=".length()).trim());
+                loadedCurrentPlayer = Integer.parseInt(
+                        line.substring("CURRENT_PLAYER=".length()).trim());
             } else if (line.startsWith("PLAYER1=")) {
                 loadedP1 = line.substring("PLAYER1=".length()).trim();
             } else if (line.startsWith("PLAYER2=")) {
@@ -284,12 +307,12 @@ public class GameManager {
         }
 
         if ("2P".equals(fileMode) && !twoPlayerMode) {
-            log("Elutasitott betoltes: 2 jatekos mentes 1 jatekos modban (" + sourcePath + ")");
+            log("Elutasitott betoltes: 2 jatekos mentes 1 jatekos modban (" + sourceLabel + ")");
             throw new IllegalStateException(
                     "Ez egy 2 jatekos mentes, 1 jatekos modban nem toltheto be!");
         }
         if ("1P".equals(fileMode) && twoPlayerMode) {
-            log("Elutasitott betoltes: 1 jatekos mentes 2 jatekos modban (" + sourcePath + ")");
+            log("Elutasitott betoltes: 1 jatekos mentes 2 jatekos modban (" + sourceLabel + ")");
             throw new IllegalStateException(
                     "Ez egy 1 jatekos mentes, 2 jatekos modban nem toltheto be!");
         }
@@ -303,7 +326,7 @@ public class GameManager {
         if ("2P".equals(fileMode) && !loadedP2.isEmpty()) {
             this.player2Name = loadedP2;
         }
-        log("Betoltes sikeres | Fajl: " + sourcePath
+        log("Betoltes sikeres | Forras: " + sourceLabel
                 + " | Mod: " + (twoPlayerMode ? "2P" : "1P")
                 + " | Aktualis jatekos: " + getCurrentPlayerName());
     }
